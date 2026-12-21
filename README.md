@@ -1,3 +1,7 @@
+> **Consolidated into [Slid-Phi-Labs/slidphilabs-platform](https://github.com/Slid-Phi-Labs/slidphilabs-platform) at `mcp/` on 2026-12-21.** This repo is archived; history preserved in the consolidation.
+
+---
+
 # Slid Phi Labs MCP (demoted pointer)
 
 This repo no longer carries the listing. Use the SPL:ACN MCP API SDK:
